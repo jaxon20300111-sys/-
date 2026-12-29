@@ -1,0 +1,6 @@
+{
+  "name": "سُكون | SUKOON",
+  "description": "مساحة من السكينة، آية بعد آية — تجربة قرآنية هادئة تجمع بين مؤقت التركيز وتلاوات القرآن الكريم والبيئات الطبيعية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
